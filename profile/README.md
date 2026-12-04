@@ -24,4 +24,4 @@ Marketplace orders, stock, returns, an online store, wholesale billing and apps 
 
 Support: support@opsetu.com · Free trial, no card needed.
 
-[Website](https://opsetu.com) · [YouTube](https://www.youtube.com/@opsetuai) · [Instagram](https://www.instagram.com/opsetuai) · [Facebook](https://www.facebook.com/opsetuai) · [Pinterest](https://www.pinterest.com/opsetuai) · [Bluesky](https://bsky.app/profile/opsetuai.bsky.social)
+[Website](https://opsetu.com) · [LinkedIn](https://www.linkedin.com/in/opsetuai/) · [X](https://x.com/Opsetuai) · [YouTube](https://www.youtube.com/@opsetuai) · [Instagram](https://www.instagram.com/opsetuai) · [Facebook](https://www.facebook.com/opsetuai) · [Pinterest](https://www.pinterest.com/opsetuai/) · [Bluesky](https://bsky.app/profile/opsetuai.bsky.social) · [Quora](https://www.quora.com/profile/Opsetu) · [Mastodon](https://mastodon.social/@opsetuai) · [Reddit](https://www.reddit.com/user/opsetuai/)
